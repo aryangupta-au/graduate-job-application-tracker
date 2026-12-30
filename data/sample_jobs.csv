@@ -1,0 +1,7 @@
+title,company,location,role_type,description,url,source,salary_min,salary_max,closing_date,synthetic
+Graduate Software Developer,Example Health Systems (synthetic),Melbourne VIC,software-developer,"Python, TypeScript, React, PostgreSQL, REST API, unit testing, Git, Docker",,synthetic-sample,70000,85000,2027-01-20,true
+IT Support Officer (Graduate),Example Council Services (synthetic),Melbourne VIC,it-support,"Service desk, Microsoft 365, Active Directory, Linux, networking, communication skills",,synthetic-sample,65000,75000,2027-01-22,true
+Graduate Cybersecurity Analyst,Example Security Group (synthetic),Sydney NSW,cybersecurity,"SIEM, incident response, networking, Linux, Python automation",,synthetic-sample,75000,90000,2027-01-25,true
+Junior Full-Stack Developer,Example Aged Care Tech (synthetic),Remote (Australia),health-tech,"React, Node.js, SQL, REST APIs, Docker, GitHub Actions, CI/CD",,synthetic-sample,72000,88000,2027-01-28,true
+Network Support Graduate,Example Networks (synthetic),Brisbane QLD,network-support,"TCP/IP, DNS, DHCP, routing, switching, Python, IT support",,synthetic-sample,68000,80000,2027-02-01,true
+Graduate Data Analyst,Example Retail Analytics (synthetic),Melbourne VIC,data,"SQL, Python, data analysis, Excel, communication skills, stakeholder reporting",,synthetic-sample,70000,84000,2027-02-03,true

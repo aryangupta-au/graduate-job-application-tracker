@@ -1,0 +1,25 @@
+{
+  "note": "Synthetic sample advertisements for demonstration only. Companies are invented.",
+  "jobs": [
+    {
+      "title": "Graduate Software Engineer",
+      "company": "Example Fintech (synthetic)",
+      "location": "Melbourne VIC",
+      "role_type": "graduate-program",
+      "synthetic": true,
+      "description": "Java, SQL, REST API, unit testing, Agile, Git, AWS fundamentals.",
+      "source": "synthetic-sample",
+      "closing_date": "2027-02-05"
+    },
+    {
+      "title": "Junior .NET Developer",
+      "company": "Example Logistics Software (synthetic)",
+      "location": "Perth WA",
+      "role_type": "software-developer",
+      "synthetic": true,
+      "description": "C#, .NET, SQL, REST APIs, unit testing, Azure, Agile delivery.",
+      "source": "synthetic-sample",
+      "closing_date": "2027-02-07"
+    }
+  ]
+}

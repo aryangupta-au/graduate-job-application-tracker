@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+.venv/
+node_modules/
+frontend/dist/
+report.html
+.env
+.DS_Store

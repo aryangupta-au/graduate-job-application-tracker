@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8765:8765"
+    environment:
+      # Set a real token before exposing this beyond your own machine.
+      JOBTRACKER_API_TOKEN: "${JOBTRACKER_API_TOKEN:-}"
+    volumes:
+      - jobtracker-data:/data
+volumes:
+  jobtracker-data:

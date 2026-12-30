@@ -1,0 +1,28 @@
+{
+  "note": "Example candidate profile for skill-gap demonstration. Edit with your real skills.",
+  "name": "Example Candidate",
+  "target_roles": [
+    "software-developer",
+    "it-support",
+    "cybersecurity"
+  ],
+  "locations": [
+    "Melbourne VIC",
+    "Remote (Australia)"
+  ],
+  "skills": [
+    "Python",
+    "TypeScript",
+    "React",
+    "Node.js",
+    "SQL",
+    "PostgreSQL",
+    "Docker",
+    "Git",
+    "Linux",
+    "Networking",
+    "Cybersecurity",
+    "REST API",
+    "Testing"
+  ]
+}

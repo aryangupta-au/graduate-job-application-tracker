@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Graduate Job Application Tracker banner">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0f2a52"/><stop offset="1" stop-color="#0e7c86"/></linearGradient></defs>
+  <rect width="1200" height="360" fill="url(#g)"/>
+  <text x="64" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Graduate Job Application Tracker</text>
+  <text x="64" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#cfe7ff">Australian graduate software, IT support, network and cybersecurity roles</text>
+  <text x="64" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#e6f4ff">Pipeline · deadlines · skill-gap analysis · interview preparation · analytics</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#0f2a52">
+    <rect x="64" y="258" width="150" height="48" rx="24" fill="#ffffff"/><text x="96" y="290">Saved</text>
+    <rect x="234" y="258" width="150" height="48" rx="24" fill="#dbeafe"/><text x="262" y="290">Applied</text>
+    <rect x="404" y="258" width="170" height="48" rx="24" fill="#bfdbfe"/><text x="430" y="290">Screening</text>
+    <rect x="594" y="258" width="170" height="48" rx="24" fill="#93c5fd"/><text x="626" y="290">Interview</text>
+    <rect x="784" y="258" width="150" height="48" rx="24" fill="#6ee7b7"/><text x="826" y="290">Offer</text>
+  </g>
+</svg>

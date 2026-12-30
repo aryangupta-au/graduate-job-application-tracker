@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graduate-job-application-tracker"
+version = "1.0.0"
+description = "Local-first job application pipeline for Australian graduate software and IT roles"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+jobtracker = "jobtracker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

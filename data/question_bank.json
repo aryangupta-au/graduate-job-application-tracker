@@ -1,0 +1,12 @@
+{
+  "note": "Original practice questions; the canonical bank lives in src/jobtracker/interviews.py.",
+  "categories": [
+    "behavioural",
+    "technical",
+    "networking",
+    "cybersecurity",
+    "it-support",
+    "health-tech",
+    "graduate"
+  ]
+}
